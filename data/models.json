@@ -9558,6 +9558,171 @@
     "sort_order": 7
   },
   {
+    "id": "discord-2026-10-arsenal-scatter-terrain",
+    "name": "Arsenal Scatter Terrain",
+    "name_raw": "Arsenal Scatter Terrain",
+    "release_id": "discord-2026-10",
+    "store_url": "",
+    "tags": [],
+    "collection": "Arsenal",
+    "type": "",
+    "notes": "",
+    "image_refs": [
+      "images/2026/10/Arsenal_scatter_terrain_vol_1.png"
+    ],
+    "sort_order": 8
+  },
+  {
+    "id": "discord-2026-10-mcv-scythe",
+    "name": "MCV Scythe",
+    "name_raw": "MCV Scythe",
+    "release_id": "discord-2026-10",
+    "store_url": "",
+    "tags": [],
+    "collection": "Arsenal",
+    "type": "",
+    "notes": "",
+    "image_refs": [
+      "images/2026/10/MCV_scythe.png"
+    ],
+    "sort_order": 9
+  },
+  {
+    "id": "discord-2026-10-battle-cogs-marco-fenris",
+    "name": "battle cogs marco fenris",
+    "name_raw": "battle cogs marco fenris",
+    "release_id": "discord-2026-10",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "gears of war",
+    "image_refs": [
+      "images/2026/10/battle_cogs_marco_fenris.png"
+    ],
+    "sort_order": 10
+  },
+  {
+    "id": "discord-2026-10-battle-cogs-core-infantry",
+    "name": "battle cogs core infantry",
+    "name_raw": "battle cogs core infantry",
+    "release_id": "discord-2026-10",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "gears of war",
+    "image_refs": [
+      "images/2026/10/battle_cogs_wave_1.png"
+    ],
+    "sort_order": 11
+  },
+  {
+    "id": "discord-2026-10-glup-shitto-speed-demon",
+    "name": "glup shitto speed demon",
+    "name_raw": "glup shitto speed demon",
+    "release_id": "discord-2026-10",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "fastest racer in the galaxy star wars galactic scrib doon",
+    "image_refs": [
+      "images/2026/10/glup_shitto_speed_demon.png"
+    ],
+    "sort_order": 12
+  },
+  {
+    "id": "discord-2026-10-immortal-helix-troopers",
+    "name": "immortal helix troopers",
+    "name_raw": "immortal helix troopers",
+    "release_id": "discord-2026-10",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "",
+    "image_refs": [
+      "images/2026/10/immortal_helix_troopers.png"
+    ],
+    "sort_order": 13
+  },
+  {
+    "id": "discord-2026-10-soldier-set-1",
+    "name": "soldier set 1",
+    "name_raw": "soldier set 1",
+    "release_id": "discord-2026-10",
+    "store_url": "",
+    "tags": [],
+    "collection": "Greathelm",
+    "type": "",
+    "notes": "",
+    "image_refs": [
+      "images/2026/10/soldier_set_1.png"
+    ],
+    "sort_order": 14
+  },
+  {
+    "id": "discord-2026-10-soldier-set-2",
+    "name": "soldier set 2",
+    "name_raw": "soldier set 2",
+    "release_id": "discord-2026-10",
+    "store_url": "",
+    "tags": [],
+    "collection": "Greathelm",
+    "type": "",
+    "notes": "",
+    "image_refs": [
+      "images/2026/10/soldier_set_2.png"
+    ],
+    "sort_order": 15
+  },
+  {
+    "id": "discord-2026-10-spooky-helms",
+    "name": "spooky helms",
+    "name_raw": "spooky helms",
+    "release_id": "discord-2026-10",
+    "store_url": "",
+    "tags": [],
+    "collection": "Greathelm",
+    "type": "",
+    "notes": "bits",
+    "image_refs": [
+      "images/2026/10/spooky_helms.png"
+    ],
+    "sort_order": 16
+  },
+  {
+    "id": "discord-2026-10-the-stig-daring-racer",
+    "name": "The Stig Daring Racer",
+    "name_raw": "The Stig Daring Racer",
+    "release_id": "discord-2026-10",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "galactic racer star wars",
+    "image_refs": [
+      "images/2026/10/The_stig_daring_racer.png"
+    ],
+    "sort_order": 17
+  },
+  {
+    "id": "discord-2026-10-the-vile-general",
+    "name": "the vile general",
+    "name_raw": "the vile general",
+    "release_id": "discord-2026-10",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "star wars general grievous",
+    "image_refs": [
+      "images/2026/10/the_vile_general.png"
+    ],
+    "sort_order": 18
+  },
+  {
     "id": "discord-2026-11-grand-federation-officers",
     "name": "Grand Federation Officers",
     "name_raw": "Grand Federation Officers",
