@@ -1,5 +1,42 @@
 [
   {
+    "id": "discord-2026-12",
+    "release_month": "2026-12",
+    "title": "December 2026",
+    "cover_image": "images/2026/12/skullmas_day_2.png",
+    "images": [
+      "images/2026/12/skullmas_day_2.png",
+      "images/2026/12/Jack_and_Lucy.png",
+      "images/2026/12/Skullmas_day_1.png",
+      "images/2026/12/Legendary_MCV_the_reaper.png",
+      "images/2026/12/The_Next_Hill_Display_Model.png",
+      "images/2026/12/cold_weather_cavalry_1.png",
+      "images/2026/12/cold_weather_cavalry_2.png"
+    ],
+    "source": "discord"
+  },
+  {
+    "id": "discord-2026-11",
+    "release_month": "2026-11",
+    "title": "November 2026",
+    "cover_image": "images/2026/11/november_last_chance.png",
+    "images": [
+      "images/2026/11/november_last_chance.png",
+      "images/2026/11/derelict_wave_1.png",
+      "images/2026/11/insurgent_at_turret.png",
+      "images/2026/11/insurgent_ordnance_operators.png",
+      "images/2026/11/MCV_broadsword.png",
+      "images/2026/11/medium_knights_set_1.png",
+      "images/2026/11/medium_knights_set_2.png",
+      "images/2026/11/R5_ground_speeder.png",
+      "images/2026/11/The_Hunt.png",
+      "images/2026/11/horde_grave_digger.png",
+      "images/2026/11/blight_grunts.png",
+      "images/2026/11/grand_federation_officers.png"
+    ],
+    "source": "discord"
+  },
+  {
     "id": "discord-2026-10",
     "release_month": "2026-10",
     "title": "October 2026",

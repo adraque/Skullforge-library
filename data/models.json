@@ -9556,5 +9556,247 @@
       "images/2026/10/PROTOCOL_mass_annelid.png"
     ],
     "sort_order": 7
+  },
+  {
+    "id": "discord-2026-11-grand-federation-officers",
+    "name": "Grand Federation Officers",
+    "name_raw": "Grand Federation Officers",
+    "release_id": "discord-2026-11",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "Star Wars Empire",
+    "image_refs": [
+      "images/2026/11/grand_federation_officers.png"
+    ],
+    "sort_order": 1
+  },
+  {
+    "id": "discord-2026-11-horde-grave-digger",
+    "name": "Horde Grave Digger",
+    "name_raw": "Horde Grave Digger",
+    "release_id": "discord-2026-11",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "gears of war",
+    "image_refs": [
+      "images/2026/11/horde_grave_digger.png"
+    ],
+    "sort_order": 2
+  },
+  {
+    "id": "discord-2026-11-blight-grunts",
+    "name": "Blight Grunts",
+    "name_raw": "Blight Grunts",
+    "release_id": "discord-2026-11",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "gears of war",
+    "image_refs": [
+      "images/2026/11/blight_grunts.png"
+    ],
+    "sort_order": 3
+  },
+  {
+    "id": "discord-2026-11-derelict-rpg-miniatures",
+    "name": "Derelict RPG miniatures",
+    "name_raw": "Derelict RPG miniatures",
+    "release_id": "discord-2026-11",
+    "store_url": "",
+    "tags": [],
+    "collection": "Derelict",
+    "type": "",
+    "notes": "Mother RPG",
+    "image_refs": [
+      "images/2026/11/derelict_wave_1.png"
+    ],
+    "sort_order": 4
+  },
+  {
+    "id": "discord-2026-11-insurgent-at-turret",
+    "name": "Insurgent AT Turret",
+    "name_raw": "Insurgent AT Turret",
+    "release_id": "discord-2026-11",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "star wars rebels",
+    "image_refs": [
+      "images/2026/11/insurgent_at_turret.png"
+    ],
+    "sort_order": 5
+  },
+  {
+    "id": "discord-2026-11-insurgent-ordnance-operators",
+    "name": "Insurgent Ordnance Operators",
+    "name_raw": "Insurgent Ordnance Operators",
+    "release_id": "discord-2026-11",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "star wars rebels",
+    "image_refs": [
+      "images/2026/11/insurgent_ordnance_operators.png"
+    ],
+    "sort_order": 6
+  },
+  {
+    "id": "discord-2026-11-mcv-broadsword",
+    "name": "MCV Broadsword",
+    "name_raw": "MCV Broadsword",
+    "release_id": "discord-2026-11",
+    "store_url": "",
+    "tags": [],
+    "collection": "Arsenal",
+    "type": "",
+    "notes": "mech",
+    "image_refs": [
+      "images/2026/11/MCV_broadsword.png"
+    ],
+    "sort_order": 7
+  },
+  {
+    "id": "discord-2026-11-great-sword-medium-armor-knights-set-1",
+    "name": "Great Sword Medium Armor Knights Set 1",
+    "name_raw": "Great Sword Medium Armor Knights Set 1",
+    "release_id": "discord-2026-11",
+    "store_url": "",
+    "tags": [],
+    "collection": "Greatsword",
+    "type": "",
+    "notes": "",
+    "image_refs": [
+      "images/2026/11/medium_knights_set_1.png"
+    ],
+    "sort_order": 8
+  },
+  {
+    "id": "discord-2026-11-great-sword-medium-armor-knights-set-2",
+    "name": "Great Sword Medium Armor Knights Set 2",
+    "name_raw": "Great Sword Medium Armor Knights Set 2",
+    "release_id": "discord-2026-11",
+    "store_url": "",
+    "tags": [],
+    "collection": "Greatsword",
+    "type": "",
+    "notes": "",
+    "image_refs": [
+      "images/2026/11/medium_knights_set_2.png"
+    ],
+    "sort_order": 9
+  },
+  {
+    "id": "discord-2026-11-r5-ground-speeder",
+    "name": "R5 Ground Speeder",
+    "name_raw": "R5 Ground Speeder",
+    "release_id": "discord-2026-11",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "star wars galactic racer",
+    "image_refs": [
+      "images/2026/11/R5_ground_speeder.png"
+    ],
+    "sort_order": 10
+  },
+  {
+    "id": "discord-2026-11-the-hunt",
+    "name": "The Hunt",
+    "name_raw": "The Hunt",
+    "release_id": "discord-2026-11",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "predator",
+    "image_refs": [
+      "images/2026/11/The_Hunt.png"
+    ],
+    "sort_order": 11
+  },
+  {
+    "id": "discord-2026-12-the-next-hill-display-model",
+    "name": "The Next Hill Display Model",
+    "name_raw": "The Next Hill Display Model",
+    "release_id": "discord-2026-12",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "Star Wars",
+    "image_refs": [
+      "images/2026/12/The_Next_Hill_Display_Model.png"
+    ],
+    "sort_order": 1
+  },
+  {
+    "id": "discord-2026-12-cold-weather-cavalry-1",
+    "name": "Cold Weather Cavalry 1",
+    "name_raw": "Cold Weather Cavalry 1",
+    "release_id": "discord-2026-12",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "Star Wars Hoth",
+    "image_refs": [
+      "images/2026/12/cold_weather_cavalry_1.png"
+    ],
+    "sort_order": 2
+  },
+  {
+    "id": "discord-2026-12-cold-weather-cavalry-2",
+    "name": "Cold Weather Cavalry 2",
+    "name_raw": "Cold Weather Cavalry 2",
+    "release_id": "discord-2026-12",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "Star Wars Hoth",
+    "image_refs": [
+      "images/2026/12/cold_weather_cavalry_2.png"
+    ],
+    "sort_order": 3
+  },
+  {
+    "id": "discord-2026-12-jack-and-lucy",
+    "name": "Jack and Lucy",
+    "name_raw": "Jack and Lucy",
+    "release_id": "discord-2026-12",
+    "store_url": "",
+    "tags": [],
+    "collection": "",
+    "type": "",
+    "notes": "skullmas grand theft auto",
+    "image_refs": [
+      "images/2026/12/Jack_and_Lucy.png",
+      "images/2026/12/skullmas_day_2.png"
+    ],
+    "sort_order": 4
+  },
+  {
+    "id": "discord-2026-12-legendary-mcv-the-reaper",
+    "name": "Legendary MCV: The Reaper",
+    "name_raw": "Legendary MCV: The Reaper",
+    "release_id": "discord-2026-12",
+    "store_url": "",
+    "tags": [],
+    "collection": "Arsenal",
+    "type": "",
+    "notes": "mcv skullmas",
+    "image_refs": [
+      "images/2026/12/Skullmas_day_1.png",
+      "images/2026/12/Legendary_MCV_the_reaper.png"
+    ],
+    "sort_order": 5
   }
 ]
