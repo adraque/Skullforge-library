@@ -9663,13 +9663,13 @@
     "sort_order": 7
   },
   {
-    "id": "discord-2026-11-great-sword-medium-armor-knights-set-1",
-    "name": "Great Sword Medium Armor Knights Set 1",
-    "name_raw": "Great Sword Medium Armor Knights Set 1",
+    "id": "discord-2026-11-greathelm-medium-armor-knights-set-1",
+    "name": "Greathelm Medium Armor Knights Set 1",
+    "name_raw": "Greathelm Medium Armor Knights Set 1",
     "release_id": "discord-2026-11",
     "store_url": "",
     "tags": [],
-    "collection": "Greatsword",
+    "collection": "Greathelm",
     "type": "",
     "notes": "",
     "image_refs": [
@@ -9678,13 +9678,13 @@
     "sort_order": 8
   },
   {
-    "id": "discord-2026-11-great-sword-medium-armor-knights-set-2",
-    "name": "Great Sword Medium Armor Knights Set 2",
-    "name_raw": "Great Sword Medium Armor Knights Set 2",
+    "id": "discord-2026-11-greathelm-medium-armor-knights-set-2",
+    "name": "Greathelm Medium Armor Knights Set 2",
+    "name_raw": "Greathelm Medium Armor Knights Set 2",
     "release_id": "discord-2026-11",
     "store_url": "",
     "tags": [],
-    "collection": "Greatsword",
+    "collection": "Greathelm",
     "type": "",
     "notes": "",
     "image_refs": [
